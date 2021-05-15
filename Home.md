@@ -78,3 +78,13 @@
 
 - **callback** : 
     callback function
+
+***
+### asyncObj.js
+
+**Description**
+- Provides a callback function for asynchronous logic
+
+**_Parameters_**
+
+- `n/a`

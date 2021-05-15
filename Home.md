@@ -88,3 +88,23 @@
 **_Parameters_**
 
 - `n/a`
+
+***
+### aliases.js
+
+**Description**
+- Checks command against aliases : used in commands.js
+
+**_Parameters_**
+
+- **prefix** : 
+    Prefix for the guild
+
+- **input** : 
+    The selection of input to be checked against all commands and aliases
+
+- **command** : 
+    Command to check input against
+
+- **callback** : 
+    callback function

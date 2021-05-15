@@ -44,3 +44,37 @@
 
 - **callback** : 
     callback function
+
+***
+### CMembed.js
+
+**Description**
+- Initializes an embed
+
+**_Parameters_**
+
+- **Discord** : 
+    Discord.js import
+
+- **client** : 
+    client object, the bot
+
+- **callback** : 
+    callback function
+
+***
+### checkCommand.js
+
+**Description**
+- Checks if a command was used based on a selection of input
+
+**_Parameters_**
+
+- **prefix** : 
+    Prefix for the guild
+
+- **input** : 
+    The selection of input to be checked against all commands and aliases
+
+- **callback** : 
+    callback function

@@ -2,6 +2,18 @@
 
 ## Documentation
 
+**Required dependencies :**
+- discord.js
+- ytdl-core
+- dotenv
+- ffmpeg-static
+- opusscript
+
+**Non-required dependencies :**
+- nodemon
+
+***
+
 ### index.js
 - Main file
 - Uses environment variables to classify sensitive variables

@@ -1,5 +1,3 @@
-#                                          Welcome to the CodeMentorsOfficial wiki!
-
 ## Documentation
 
 **Required dependencies :**

@@ -12,6 +12,9 @@
 **Non-required dependencies :**
 - nodemon
 
+**Archived dependencies :**
+- youtube-search
+
 ***
 
 ### index.js

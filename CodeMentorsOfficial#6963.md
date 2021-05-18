@@ -122,3 +122,18 @@
 
 - **callback** : 
     callback function
+
+***
+
+### checkCommand.js
+
+**Description**
+- Checks inputs against all aliases and returns whether the input string is a command.
+
+**Parameters**
+
+- **input** : 
+    The selection of input to be checked against all aliases
+
+- **callback** : 
+    callback function

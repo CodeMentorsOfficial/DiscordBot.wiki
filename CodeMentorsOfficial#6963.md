@@ -132,6 +132,9 @@
 
 **Parameters**
 
+- **prefix** : 
+    Prefix for the guild
+
 - **input** : 
     The selection of input to be checked against all aliases
 

@@ -6,6 +6,7 @@
 - dotenv
 - ffmpeg-static
 - opusscript
+- request
 
 **Non-required dependencies :**
 - nodemon

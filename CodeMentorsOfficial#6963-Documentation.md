@@ -94,7 +94,7 @@
     callback function
 
 ***
-### asyncObj.js
+### asyncObj.js - deprecated (removed in future version)
 
 **Description**
 - Provides a callback function for asynchronous logic

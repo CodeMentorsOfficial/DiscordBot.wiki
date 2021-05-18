@@ -130,7 +130,7 @@
 **Description**
 - Checks inputs against all aliases and returns whether the input string is a command.
 
-**Parameters**
+**_Parameters_**
 
 - **prefix** : 
     Prefix for the guild
@@ -140,3 +140,23 @@
 
 - **callback** : 
     callback function
+
+***
+
+### a.js
+
+**Description**
+- Holds a list of all aliases
+
+**_Parameters_**
+`n/a`
+
+***
+
+### c.js
+
+**Description**
+- Holds a list of all commands with correct syntax
+
+**_Parameters_**
+`n/a`
